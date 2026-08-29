@@ -1,0 +1,400 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #0a0a0a !important;
+  color: #f5f5f5 !important;
+  font-family: "Crimson Pro", serif;
+}
+
+/* NAVBAR */
+.navbar {
+  background: rgba(0, 0, 0, 0.85) !important;
+  border-bottom: 1px solid rgba(255, 215, 0, 0.15);
+  backdrop-filter: blur(12px);
+  padding: 8px 32px;
+  transition: all 0.3s ease;
+}
+.navbar.scrolled {
+  background: rgba(0, 0, 0, 0.95) !important;
+}
+.navbar-brand {
+  font-family: "Cinzel", serif;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #ffd700 !important;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+.navbar-brand span {
+  color: #c0392b;
+}
+.nav-link {
+  font-family: "Cinzel", serif;
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(255, 215, 0, 0.7) !important;
+  margin: 0 8px;
+  transition: color 0.3s;
+  position: relative;
+}
+.nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #ffd700;
+  transition: width 0.3s;
+}
+.nav-link:hover,
+.nav-link.active {
+  color: #ffd700 !important;
+}
+.nav-link:hover::after,
+.nav-link.active::after {
+  width: 100%;
+}
+.lang-toggle {
+  background: transparent;
+  border: 1px solid rgba(255, 215, 0, 0.4);
+  color: #ffd700;
+  font-family: "Cinzel", serif;
+  font-size: 0.7rem;
+  letter-spacing: 0.15em;
+  padding: 4px 12px;
+  pointer-events: auto;
+  cursor: pointer;
+  user-select: none;
+  transition: all 0.3s ease;
+}
+.lang-toggle:hover {
+  background: rgba(255, 215, 0, 0.15);
+  box-shadow: 0 0 10px rgba(255, 215, 0, 0.2);
+}
+
+
+/* PAGE HEADER */
+.page-section-label {
+  font-family: "Cinzel", serif;
+  font-size: 0.65rem;
+  letter-spacing: 0.5em;
+  text-transform: uppercase;
+  color: #d4af37;
+  opacity: 0.8;
+  margin-bottom: 12px;
+}
+.page-section-title {
+  font-family: "Cinzel Decorative", serif;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 700;
+  color: #f5f5f5;
+  line-height: 1.15;
+}
+.page-section-title span {
+  color: #d4af37;
+}
+.events-header {
+  background: #0d0005;
+  padding: 128px 0 72px;
+  position: relative;
+  overflow: hidden;
+}
+.events-header::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("../images/header-bg-pattern.svg") repeat;
+  background-size: 45px 45px;
+  opacity: 0.25;
+  z-index: 0;
+}
+.header-inner {
+  position: relative;
+  z-index: 1;
+}
+.header-sub {
+  color: rgba(245, 245, 245, 0.75);
+  font-size: 1.05rem;
+  max-width: 620px;
+  margin-top: 18px;
+}
+
+/* FOOTER */
+.site-footer {
+  background: #080508;
+  border-top: 1px solid rgba(212, 175, 55, 0.15);
+  padding: 64px 0 24px;
+  color: rgba(245, 245, 245, 0.85);
+}
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 32px;
+  max-width: 1200px;
+  margin: 0 auto;
+  align-items: flex-start;
+}
+.footer-brand,
+.footer-links,
+.footer-social-section {
+  flex: 1 1 240px;
+  min-width: 240px;
+  display: flex;
+  flex-direction: column;
+}
+.footer-desc {
+  color: rgba(245, 245, 245, 0.7);
+  line-height: 1.9;
+  max-width: 420px;
+}
+.footer-logo {
+  font-family: "Cinzel", serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #ffd700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  text-decoration: none;
+  display: inline-block;
+  margin-bottom: 16px;
+}
+.footer-logo span {
+  color: #c0392b;
+}
+.footer-title {
+  font-family: "Cinzel", serif;
+  font-size: 1rem;
+  color: #f5f5f5;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 24px;
+}
+.footer-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.footer-list li {
+  margin-bottom: 12px;
+}
+.footer-list a {
+  color: rgba(245, 245, 245, 0.75);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+.footer-list a:hover {
+  color: #ffd700;
+}
+.footer-social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+}
+.footer-social a {
+  color: #d4af37;
+  font-size: 1.25rem;
+  transition:
+    transform 0.3s ease,
+    color 0.3s ease;
+}
+.footer-social a:hover {
+  color: #fff;
+  transform: translateY(-4px);
+}
+.footer-bottom {
+  text-align: center;
+  padding-top: 32px;
+  margin-top: 48px;
+  border-top: 1px solid rgba(212, 175, 55, 0.1);
+  font-size: 0.9rem;
+}
+
+/* BREADCRUMB */
+.breadcrumb {
+  background: transparent;
+  padding: 0;
+}
+.breadcrumb-item a {
+  color: #d4af37;
+  text-decoration: none;
+  font-family: "Cinzel", serif;
+  font-size: 0.85rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.breadcrumb-item.active {
+  color: #ffd700;
+  font-family: "Cinzel", serif;
+  font-size: 0.85rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+.breadcrumb-item + .breadcrumb-item::before {
+  color: rgba(212, 175, 55, 0.5);
+  content: "›";
+}
+
+/* CHARACTER DETAIL PAGES */
+.detail-main-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+}
+.detail-img-container {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.8);
+  width: 360px;
+  max-width: 90%;
+}
+.detail-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.detail-content {
+  width: 100%;
+  max-width: 860px;
+}
+.detail-title {
+  font-family: "Cinzel Decorative", serif;
+  font-size: 3rem;
+  color: #f5f5f5;
+  margin-bottom: 24px;
+  line-height: 1.1;
+  text-align: center;
+}
+.detail-role {
+  font-family: "Cinzel", serif;
+  color: #d4af37;
+  font-size: 1rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  display: block;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 16px;
+}
+.detail-desc {
+  font-size: 1.15rem;
+  color: rgba(245, 245, 245, 0.85);
+  line-height: 1.8;
+  margin-bottom: 24px;
+}
+.detail-desc h3 {
+  font-family: "Cinzel Decorative", serif;
+  color: #d4af37;
+  font-size: 1.8rem;
+  margin: 32px 0 16px;
+}
+
+/* REKOMENDASI */
+.rekomendasi-section {
+  background: linear-gradient(180deg, #0a0a0a 0%, #1a0008 100%);
+  padding: 80px 0;
+  border-top: 1px solid rgba(212, 175, 55, 0.1);
+}
+.rekomendasi-title {
+  font-family: "Cinzel Decorative", serif;
+  text-align: center;
+  color: #d4af37;
+  margin-bottom: 48px;
+  font-size: 2.5rem;
+}
+.rekomendasi-card {
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid rgba(212, 175, 55, 0.2);
+  transition:
+    transform 0.3s,
+    border-color 0.3s,
+    box-shadow 0.3s;
+}
+.rekomendasi-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(212, 175, 55, 0.5);
+  box-shadow: 0 8px 24px rgba(212, 175, 55, 0.2);
+}
+.rekomendasi-img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+/* RESPONSIVE LAYOUT OVERRIDES (GLOBAL) */
+@media (max-width: 991.98px) {
+  .navbar {
+    padding: 12px 16px;
+  }
+  .navbar-nav {
+    padding: 16px 0;
+  }
+  .lang-toggle {
+    margin-left: 12px !important;
+  }
+  
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 40px;
+  }
+  .footer-brand, .footer-links, .footer-social-section {
+    align-items: center;
+    max-width: 100%;
+  }
+  .footer-desc {
+    text-align: center;
+    margin: 0 auto;
+  }
+  .footer-social {
+    justify-content: center;
+  }
+
+  .detail-title {
+    font-size: 2.2rem;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .navbar-brand {
+    font-size: 1.1rem;
+    letter-spacing: 0.1em;
+  }
+  .page-section-title {
+    font-size: 1.8rem;
+  }
+  .detail-img-container {
+    width: 100%;
+  }
+  .detail-title {
+    font-size: 1.8rem;
+  }
+}
+
+@media (min-width: 992px) {
+  .detail-main-wrapper {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 60px;
+  }
+  .detail-img-container {
+    width: 400px;
+    flex-shrink: 0;
+  }
+  .detail-content {
+    flex-grow: 1;
+  }
+  .detail-title, .detail-role {
+    text-align: left;
+  }
+}

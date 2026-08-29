@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="24" viewBox="0 0 400 24" fill="none">
+  <defs>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d4af37" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#d4af37" stop-opacity="1"/>
+      <stop offset="50%" stop-color="#f5d060" stop-opacity="1"/>
+      <stop offset="80%" stop-color="#d4af37" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#d4af37" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <!-- Main line -->
+  <line x1="0" y1="12" x2="400" y2="12" stroke="url(#gold)" stroke-width="1"/>
+  <!-- Center diamond -->
+  <polygon points="200,4 208,12 200,20 192,12" fill="#d4af37"/>
+  <!-- Inner diamond -->
+  <polygon points="200,7 205,12 200,17 195,12" fill="#1a1a2e"/>
+  <!-- Left ornaments -->
+  <circle cx="160" cy="12" r="2.5" fill="#d4af37"/>
+  <circle cx="140" cy="12" r="1.5" fill="#d4af37" opacity="0.6"/>
+  <circle cx="120" cy="12" r="1" fill="#d4af37" opacity="0.3"/>
+  <!-- Right ornaments -->
+  <circle cx="240" cy="12" r="2.5" fill="#d4af37"/>
+  <circle cx="260" cy="12" r="1.5" fill="#d4af37" opacity="0.6"/>
+  <circle cx="280" cy="12" r="1" fill="#d4af37" opacity="0.3"/>
+  <!-- Scrollwork left -->
+  <path d="M170,12 Q175,6 180,12 Q185,18 190,12" stroke="#d4af37" stroke-width="0.8" fill="none" opacity="0.7"/>
+  <!-- Scrollwork right -->
+  <path d="M210,12 Q215,6 220,12 Q225,18 230,12" stroke="#d4af37" stroke-width="0.8" fill="none" opacity="0.7"/>
+</svg>
